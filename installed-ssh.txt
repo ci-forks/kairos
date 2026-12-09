@@ -1,0 +1,32 @@
+#############################################################################
+#                                                                           #
+#                               NOTICE                                      #
+#                                                                           #
+#  This system is for the use of authorized users only. Individuals using   #
+#  this system without authority, or in excess of their authority, are      #
+#  subject to having all of their activities on this system monitored and   #
+#  recorded by system personnel.                                            #
+#                                                                           #
+#  Anyone using this system expressly consents to such monitoring and is    #
+#  advised that if such monitoring reveals possible evidence of criminal    #
+#  activity, system personnel may provide the evidence to law enforcement   #
+#  officials.                                                               #
+#                                                                           #
+#############################################################################
+qa-6317-node
+uid=1001(qauser) gid=1001(qauser) groups=1001(qauser),900(admin)
+BOOT_IMAGE=(loop0)/boot/vmlinuz console=ttyS0 console=tty1 splash net.ifnames=1 rd.cos.oemlabel=COS_OEM rd.cos.oemtimeout=10 panic=5 rd.emergency=reboot rd.shell=0 systemd.crash_reboot=yes quiet root=LABEL=COS_ACTIVE cos-img/filename=/cOS/active.img selinux=0
+KAIROS_INIT_VERSION="v4.9.1-dev.12+ga3f218d7"
+KAIROS_VERSION="v4.9.0-12-ga3f218d7"
+active_bootNAME                  LABEL  SIZE
+fd0                            4K
+loop0                        486M
+loop1                          1M
+├─loop1p1                    504K
+│ └─loop1p1-24-verity          4K
+└─loop1p2                    508K
+  └─loop1p1-24-verity          4K
+sr0                         1024M
+vda                           30G
+├─vda1                         1M
+├─vda2                        64M
